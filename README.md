@@ -4,6 +4,10 @@
 </div>
 
 <div align="center">
+  <img src="YOUR_CHARACTER_IMAGE_URL_HERE" width="175" style="border-radius: 50%; border: 2px solid #D4AF37;" alt="Siddharth Singh — Custom Archivist Character"/>
+</div>
+
+<div align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=26&pause=1200&color=D4AF37&center=true&vCenter=true&width=700&lines=Every+Emotion+Has+A+Lafz...+%E2%9C%A6;Siddharth+Singh+%7C+CSE+Undergrad+%40+LPU;Dream.+Discover..+Donate...+Delight....;Building+Interactive+Web+%26+AI+Archives" alt="Lafz Locator Typing SVG" />
 </div>
 
@@ -65,7 +69,7 @@
 </p>
 
 <br/>
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Celestial Divider"/>
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Animated Gradient Line"/>
 <br/>
 
 <p align="center">
