@@ -4,7 +4,7 @@
 </div>
 
 <div align="center">
-  <img src="YOUR_CHARACTER_IMAGE_URL_HERE" width="175" style="border-radius: 50%; border: 2px solid #D4AF37;" alt="Siddharth Singh — Custom Archivist Character"/>
+  <img src="YOUR_ENDERMAN_CHARACTER_IMAGE_URL_HERE" width="190" style="border-radius: 50%; border: 2px solid #D4AF37;" alt="Siddharth Singh & Commit-Stealing Enderman"/>
 </div>
 
 <div align="center">
