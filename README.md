@@ -1,32 +1,26 @@
-<!-- ✦ LAFZ LOCATOR — CELESTIAL LITERARY ARCHIVE ✦ -->
+<!-- ✦ LAFZ LOCATOR — CREAM PARCHMENT EDITION ✦ -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:7E22CE,100:D4AF37&height=110&section=header&animation=fadeIn" width="100%" alt="Celestial wave header"/>
-</div>
-
-<!-- Animated character (put hero.svg in /assets of this repo) -->
-<div align="center">
-  <img src="./assets/hero.svg" width="760" alt="Siddharth Singh — animated character under a celestial sky"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F6EFDF,50:E3C77A,100:B8891F&height=100&section=header" width="100%" alt="Parchment wave header"/>
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1200&color=D4AF37&center=true&vCenter=true&width=760&lines=Every+emotion+has+a+lafz...+%E2%9C%A6;CSE+Undergrad+%40+Lovely+Professional+University;Dream.+Discover..+Donate...+Delight....;Backend+%7C+Full-Stack+%7C+AI+Engineering;I+write+code+the+way+poets+write+verse" alt="Typing SVG"/>
+  <img src="./assets/hero.svg" width="760" alt="Siddharth Singh — animated character under a parchment sky"/>
+</div>
+
+<div align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1200&color=8A6A1C&background=F6EFDF&center=true&vCenter=true&width=760&height=60&lines=Every+emotion+has+a+lafz...+%E2%9C%A6;CSE+Undergrad+%40+Lovely+Professional+University;Dream.+Discover..+Donate...+Delight....;Backend+%7C+Full-Stack+%7C+AI+Engineering;I+write+code+the+way+poets+write+verse" alt="Typing SVG"/>
 </div>
 
 <p align="center">
-  <i>"Every emotion has a lafz..."</i><br/>
-  Engineer by training, poet by temperament — building thoughtful web experiences, interactive 3D spaces and AI-powered tools.
+  <a href="https://lafzlocator.netlify.app"><img src="https://img.shields.io/badge/Flagship-Lafz_Locator-B8891F?style=for-the-badge&logo=netlify&logoColor=white&labelColor=2B2118" alt="Lafz Locator"/></a>
+  <a href="https://portfoliosamsiddh.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Reading_Room-7E3F98?style=for-the-badge&logo=vercel&logoColor=white&labelColor=2B2118" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/siddharth-singh-b7368844b"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=2B2118" alt="LinkedIn"/></a>
+  <img src="https://komarev.com/ghpvc/?username=siddharthsingh2784&label=Visitors&color=B8891F&style=for-the-badge" alt="Profile views"/>
 </p>
 
-<p align="center">
-  <a href="https://lafzlocator.netlify.app"><img src="https://img.shields.io/badge/Flagship-Lafz_Locator-D4AF37?style=for-the-badge&logo=netlify&logoColor=0D1117" alt="Lafz Locator"/></a>
-  <a href="https://portfoliosamsiddh.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Reading_Room-7E22CE?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/siddharth-singh-b7368844b"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <img src="https://komarev.com/ghpvc/?username=siddharthsingh2784&label=Visitors&color=7E22CE&style=for-the-badge" alt="Profile views"/>
-</p>
+<p align="center"><img src="./assets/divider.svg" width="100%" alt="divider"/></p>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider"/>
-
-### 📜 The Manuscript (about me, in code)
+### 📜 The Manuscript
 
 ```python
 class Siddharth:
@@ -47,7 +41,7 @@ class Siddharth:
         return "open to internships & full-time roles ✦"
 ```
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider"/>
+<p align="center"><img src="./assets/divider.svg" width="100%" alt="divider"/></p>
 
 ### 🌙 How a Build Is Born
 
@@ -57,9 +51,13 @@ flowchart LR
     B --> C([🛠 Donate<br/>ship it so it helps someone])
     C --> D([✨ Delight<br/>polish until it feels alive])
     D -.->|next lafz| A
+    style A fill:#F6EFDF,stroke:#B8891F,color:#2B2118
+    style B fill:#F6EFDF,stroke:#B8891F,color:#2B2118
+    style C fill:#F6EFDF,stroke:#B8891F,color:#2B2118
+    style D fill:#F6EFDF,stroke:#B8891F,color:#2B2118
 ```
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider"/>
+<p align="center"><img src="./assets/divider.svg" width="100%" alt="divider"/></p>
 
 ### 📖 The Shelf of Builds
 
@@ -72,44 +70,40 @@ flowchart LR
 | **TruthPay** `🧾` *(hackathon build)* | UPI transaction-ID & UTR verifier with a cloud registry that catches fake or reused payment screenshots at the counter. | `HTML` `JavaScript` `Cloud Registry` | [Repo](https://github.com/tanujapremalatha/truthpay) · [Live](https://truthpayinit.netlify.app/) |
 | **Portfolio** `🪞` | Selected product & UI design work, calm digital interfaces and personal web experiments. | `HTML` `UI Design` | [Repo](https://github.com/siddharthsingh2784/portfolio) · [Live](https://portfoliosamsiddh.vercel.app/) |
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider"/>
+<p align="center"><img src="./assets/divider.svg" width="100%" alt="divider"/></p>
 
 ### 🕯️ Desk & Stack
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,java,js,ts,html,css,tailwind,nodejs,fastapi,nextjs,threejs,firebase,git,github,vercel,vscode&theme=dark" alt="Tech stack"/>
+    <img src="https://skillicons.dev/icons?i=py,java,js,ts,html,css,tailwind,nodejs,fastapi,nextjs,threejs,firebase,git,github,vercel,vscode&theme=light" alt="Tech stack"/>
   </a>
 </p>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider"/>
+<p align="center"><img src="./assets/divider.svg" width="100%" alt="divider"/></p>
 
 ### 🔭 Archive Telemetry
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=siddharthsingh2784&show_icons=true&theme=tokyonight&hide_border=false&border_color=D4AF3740&bg_color=0D1117&title_color=D4AF37&icon_color=A855F7&ring_color=A855F7" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=siddharthsingh2784&layout=compact&theme=tokyonight&hide_border=false&border_color=A855F740&bg_color=0D1117&title_color=D4AF37" alt="Top languages"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=siddharthsingh2784&show_icons=true&hide_border=false&border_color=E2D6BC&bg_color=F6EFDF&title_color=8A6A1C&text_color=2B2118&icon_color=7E3F98" alt="GitHub stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=siddharthsingh2784&layout=compact&hide_border=false&border_color=E2D6BC&bg_color=F6EFDF&title_color=8A6A1C&text_color=2B2118" alt="Top languages"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=siddharthsingh2784&theme=tokyonight&hide_border=false&border_color=D4AF3740&background=0D1117&stroke=D4AF37&ring=A855F7&fire=D4AF37&currStreakLabel=D4AF37" alt="GitHub streak"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=siddharthsingh2784&hide_border=false&border=E2D6BC&background=F6EFDF&stroke=E2D6BC&ring=B8891F&fire=B8891F&currStreakNum=2B2118&sideNums=2B2118&currStreakLabel=B8891F&sideLabels=6F5F4E&dates=6F5F4E" alt="GitHub streak"/>
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=siddharthsingh2784&theme=onedark&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" alt="Trophies"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=siddharthsingh2784&bg_color=0D1117&color=D4AF37&line=A855F7&point=D4AF37&area=true&area_color=A855F7&hide_border=false&border_color=D4AF3740" width="95%" alt="Contribution graph"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=siddharthsingh2784&bg_color=F6EFDF&color=8A6A1C&line=7E3F98&point=2B2118&area=true&area_color=B8891F&hide_border=false&border_color=E2D6BC" width="95%" alt="Contribution graph"/>
 </p>
 
 ### 🐍 The Snake Reads My Commits
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/siddharthsingh2784/siddharthsingh2784/output/github-snake-dark.svg" width="95%" alt="Contribution snake"/>
+  <img src="https://raw.githubusercontent.com/siddharthsingh2784/siddharthsingh2784/output/github-snake-cream.svg" width="95%" alt="Contribution snake"/>
 </p>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider"/>
+<p align="center"><img src="./assets/divider.svg" width="100%" alt="divider"/></p>
 
 ### ✉️ Let's Write Something Together
 
@@ -123,5 +117,5 @@ Building something that needs both rigor and a little poetry? Reach me on
 </p>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:D4AF37,55:7E22CE,100:0D1117&height=100&section=footer&animation=fadeIn" width="100%" alt="Celestial footer wave"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:B8891F,50:E3C77A,100:F6EFDF&height=90&section=footer" width="100%" alt="Parchment footer wave"/>
 </div>
