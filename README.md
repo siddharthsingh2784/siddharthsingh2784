@@ -68,7 +68,7 @@ flowchart LR
 | **SKILL//SWAP** `🔁` | Peer-to-peer, non-monetary skill exchange (guitar for Spanish, anyone?) in a parchment-meets-celestial aesthetic. | `JavaScript` `Tailwind CSS` `Firebase RTDB` | [Repo](https://github.com/siddharthsingh2784/skilswapinit) · [Live](https://skilswapinit.vercel.app/) |
 | **TruthLens** `🔍` *(team build)* | AI platform that analyzes online claims and surfaces evidence-based insight against misinformation. | `TypeScript` `AI Forensics` | [Repo](https://github.com/ishaansharma2007/TruthLens) · [Live](https://truthlensishasiddh.netlify.app/) |
 | **TruthPay** `🧾` *(hackathon build)* | UPI transaction-ID & UTR verifier with a cloud registry that catches fake or reused payment screenshots at the counter. | `HTML` `JavaScript` `Cloud Registry` | [Repo](https://github.com/tanujapremalatha/truthpay) · [Live](https://truthpayinit.netlify.app/) |
-| **Portfolio** `🪞` | Selected product & UI design work, calm digital interfaces and personal web experiments. | `HTML` `UI Design` | [Repo](https://github.com/siddharthsingh2784/portfolio) · [Live](https://portfoliosamsiddh.vercel.app/) |
+| **Portfolio** `🪞` | Selected product & UI design work, calm and digital interfaces and personal web experiments. | `HTML` `UI Design` | [Repo](https://github.com/siddharthsingh2784/portfolio) · [Live](https://portfoliosamsiddh.vercel.app/) |
 
 <p align="center"><img src="./assets/divider.svg" width="100%" alt="divider"/></p>
 
