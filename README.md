@@ -107,7 +107,7 @@ flowchart LR
 
 ### ✉️ Let's Write Something Together
 
-Building something that needs both rigor and a little poetry? Reach me on
+Building something that needs both rigor and a little poetry? Reach me on...
 [LinkedIn](https://www.linkedin.com/in/siddharth-singh-b7368844b) or peek inside the
 [portfolio](https://portfoliosamsiddh.vercel.app/).
 
